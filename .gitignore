@@ -1,0 +1,86 @@
+# ---- Build directories ----
+/build/
+/out/
+/dist/
+/cmake-build-*/
+
+# ---- CMake / Ninja / Make generated ----
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+Makefile
+
+# ---- Qt generated ----
+*_autogen/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qrc.depends
+*.pro.user
+*.qmake.stash
+
+# ---- C/C++ build artifacts ----
+*.obj
+*.o
+*.lo
+*.a
+*.lib
+*.dll
+*.dylib
+*.so
+*.exp
+*.pdb
+*.ilk
+*.exe
+
+# ---- Runtime / cache / temp ----
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+*.swo
+*.orig
+
+# ---- IDE / editor ----
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.opensdf
+*.sdf
+
+# ---- Visual Studio ----
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---- Package / dependency ----
+vcpkg_installed/
+
+# ---- Project specific ----
+*.avi
+*.xml
+!resources/

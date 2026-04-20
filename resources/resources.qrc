@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <!-- 图标资源 -->
+        <file>images/main.png</file>
+        <file>images/001.png</file>
+        <file>images/002.png</file>
+        <file>images/003.png</file>
+        <file>images/004.png</file>
+        <file>images/005.png</file>
+        <file>images/006.png</file>
+        <file>images/007.png</file>
+        <file>images/008.png</file>
+        
+        <!-- 视频资源 -->
+        <file>videos/001.mp4</file>
+    </qresource>
+</RCC>
